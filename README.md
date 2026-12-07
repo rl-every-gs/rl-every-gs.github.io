@@ -1,33 +1,16 @@
-# RL Every GS — Project Websites
+# RLGS website redirect
 
-This repository contains the project websites for RL Every GS. Research code and reproduction instructions are maintained separately in [rl-every-gs/rlgs](https://github.com/rl-every-gs/rlgs).
+The RLGS project website is now hosted at:
 
-## RLGS
+https://gtk-lab-sw.github.io/rlgs.github.io/rlgs/
 
-The RLGS paper website is in [`rlgs/`](rlgs/):
+This repository keeps the previous addresses working:
 
-```text
-rlgs/
-├── index.html
-├── styles.css
-├── script.js
-└── assets/
-```
+- https://rl-every-gs.github.io/
+- https://rl-every-gs.github.io/rlgs/
 
-- Current shared website: [RLGS project page](https://rlgs-share-ad5bebf9f9504206.lizhan416824.chatgpt.site/).
-- Planned GitHub Pages address: `https://rl-every-gs.github.io/rlgs/`.
-- This repository is private and GitHub Pages is disabled. The planned address is not published.
+Both entry pages redirect automatically to the new website. JavaScript preserves query parameters and section anchors; an HTML refresh and a visible link provide fallbacks.
 
-## Local Preview
+Research code remains at [rl-every-gs/rlgs](https://github.com/rl-every-gs/rlgs). The previous website assets remain in this repository.
 
-No build step is required. Open `rlgs/index.html` directly, or run the following command from the repository root:
-
-```bash
-python -m http.server 4174 --bind 127.0.0.1
-```
-
-Then open `http://127.0.0.1:4174/rlgs/`.
-
-## Migration
-
-The website files were copied without content changes from `rl-every-gs/rlgs` at commit `8044f14`. Moving these files does not update the existing shared website or enable GitHub Pages.
+Changes pushed to `main` are published through GitHub Pages.
