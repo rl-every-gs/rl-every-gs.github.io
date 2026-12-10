@@ -2,7 +2,7 @@
 
 The RLGS project website is now hosted at:
 
-https://gtk-lab-sw.github.io/rlgs.github.io/rlgs/
+https://gtk-lab-sw.github.io/RLGS/
 
 
 Both entry pages redirect automatically to the new website. JavaScript preserves query parameters and section anchors; an HTML refresh and a visible link provide fallbacks.
